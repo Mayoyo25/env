@@ -1,0 +1,23 @@
+{
+  "name": "env-vars-playground",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A hands-on Next.js playground that teaches how environment variables really behave across Server Components, Client Components, Route Handlers, Middleware, and Server Actions — and how to verify it yourself.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "check:leaks": "node scripts/check-leaks.mjs",
+    "verify": "npm run build && npm run check:leaks"
+  },
+  "dependencies": {
+    "next": "16.2.10",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@next/env": "16.2.10",
+    "@tailwindcss/postcss": "^4",
+    "tailwindcss": "^4"
+  }
+}
