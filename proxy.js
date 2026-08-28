@@ -2,12 +2,6 @@ import { NextResponse } from 'next/server'
 
 // Next.js 16 renamed `middleware.js` to `proxy.js` (and the exported
 // `middleware` function to `proxy`) to make the network boundary explicit.
-// The old middleware.js file still works for Edge-runtime use cases but is
-// deprecated — proxy.js always runs on the Node.js runtime and that can't
-// be configured away. See /problems/04-middleware for the full story,
-// including what changes when you (or an older tutorial) still reach for
-// the Edge runtime elsewhere in a project (Route Handlers, older
-// middleware.js files, etc).
 export function proxy(request) {
   const { pathname } = request.nextUrl
 

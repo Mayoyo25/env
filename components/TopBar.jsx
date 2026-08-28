@@ -11,7 +11,7 @@ export default function TopBar() {
         </div>
         <div className="ml-1 hidden items-center gap-1 rounded-md border border-[var(--color-border)] bg-[var(--color-panel)] px-3 py-1 font-mono text-xs text-[var(--color-ink-muted)] sm:flex">
           <span className="text-[var(--color-public)]">https://</span>
-          <span>your-app.vercel.app</span>
+          <span>env-inspector-zeta.vercel.app</span>
         </div>
         <Link
           href="/"

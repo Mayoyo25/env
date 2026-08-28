@@ -79,7 +79,7 @@ export default function Page() {
           </>,
           <>
             From a terminal once deployed:{' '}
-            <code className="font-mono">curl -I https://your-app.vercel.app/api/middleware-demo</code>{' '}
+            <code className="font-mono">curl -I https://env-inspector-zeta.vercel.app/api/middleware-demo</code>{' '}
             shows the same headers with zero JavaScript involved — headers are metadata on the
             HTTP response, not something a browser adds.
           </>,
